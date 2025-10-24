@@ -1,0 +1,19 @@
+
+> client@0.1.0 dev D:\Front papka\ecommerce-backend\apps\client
+> next dev --turbopack --port 3002
+
+ ⚠ Warning: Found multiple lockfiles. Selecting D:\Front papka\ecommerce-backend\pnpm-lock.yaml.
+   Consider removing the lockfiles at:
+   * D:\Front papka\ecommerce-backend\apps\client\package-lock.json
+
+ ⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3002
+    at <unknown> (Error: listen EADDRINUSE: address already in use :::3002)
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3002
+}
+[?25h
